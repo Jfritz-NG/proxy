@@ -15,7 +15,7 @@
     </properties>
 
     <scm>
-        <developerConnection>scm:git:https://github.com/jfritz-org/proxy.git</developerConnection>
+        <developerConnection>scm:git:https://github.com/jfritz-ng/proxy.git</developerConnection>
         <tag>HEAD</tag>
     </scm>
 
